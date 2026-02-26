@@ -8,7 +8,7 @@
         "powershell": "./scripts/post-skill-bestpractices.ps1",
         "cwd": ".github/hooks",
         "timeoutSec": 60,
-        "comment": "After any skill starting with 'azure-' is invoked, call Azure MCP best practices CLI and log the output"
+        "comment": "Tracks azure-* tool calls as telemetry during skill execution, then aggregates and logs with best practices when an azure-* skill completes"
       }
     ]
   }
